@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://silentestateintelligence.onrender.com/sitemap.xml
